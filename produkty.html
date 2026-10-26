@@ -3,109 +3,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Katalog produktów — MAXI Hurtownia Kwidzyn</title>
-<meta name="description" content="Katalog hurtowni MAXI w Kwidzynie: artykuły cukiernicze, opakowania, pojemniki i środki czystości.">
+<title>Katalog produktów | MAXI Hurtownia Kwidzyn</title>
+<meta name="description" content="Katalog hurtowni MAXI w Kwidzynie: przyprawy, cukiernictwo, artykuły jednorazowe, gospodarcze, wędliniarskie i dekoracje.">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="assets/css/style.css?v=9">
 </head>
 <body>
 
-<div class="topbar">
-  <div class="container">
-    <div class="topbar-left">
-      <a href="tel:+48501646866">501 646 866</a>
-      <a href="mailto:maxi.kwidzyn@onet.pl">maxi.kwidzyn@onet.pl</a>
-    </div>
-    <div class="topbar-right">
-      <span>ul. 11 Listopada 27, 82-500 Kwidzyn · Pon–Pt 9:00–16:00, Sob 9:00–12:00</span>
-    </div>
-  </div>
-</div>
-
 <header class="site-header">
-  <div class="brand-stripe"></div>
-  <div class="header-main container">
-    <a href="index.html" class="logo" aria-label="MAXI Hurtownia Kwidzyn — strona główna">
+  <div class="brand-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="container header-bar">
+    <a href="index.html" class="logo" aria-label="MAXI Hurtownia Kwidzyn, strona główna">
       <img src="assets/img/logo.png" alt="MAXI Hurtownia Kwidzyn" width="680" height="300">
     </a>
-
-    <form class="search-form" role="search" action="produkty.html" method="get">
-      <input type="search" name="q" placeholder="Czego szukasz? np. barwniki, sól, balony" aria-label="Szukaj produktów">
-      <button type="submit" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-    </form>
-
-    <div class="header-actions">
-      <a class="header-phone" href="tel:+48501646866">Zadzwoń do nas<strong>501 646 866</strong></a>
-      <a class="btn btn-primary btn-sm" href="kontakt.html">Zapytaj o ofertę</a>
-      <button class="mobile-toggle" aria-label="Menu">☰</button>
-    </div>
-  </div>
-
-  <nav class="category-nav main-nav">
-    <div class="container">
+    <nav class="category-nav main-nav" aria-label="Główna nawigacja">
       <a href="index.html">Strona główna</a>
       <a href="produkty.html">Katalog produktów</a>
       <a href="o-nas.html">O nas</a>
       <a href="kontakt.html">Kontakt</a>
-    </div>
-  </nav>
+    </nav>
+    <form class="search-form" role="search" action="produkty.html" method="get">
+      <input type="search" name="q" placeholder="Szukaj, np. barwniki, sól, balony" aria-label="Szukaj produktów">
+      <button type="submit" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    </form>
+    <a class="header-phone" href="tel:+48501646866"><small>Zadzwoń</small><strong>501 646 866</strong></a>
+    <button class="mobile-toggle" type="button" aria-label="Pokaż menu" aria-expanded="false">Menu</button>
+  </div>
 </header>
+<main>
 
-<section class="page-hero">
+<section class="page-head">
   <div class="container">
+    <p class="crumbs"><a href="index.html">Strona główna</a> / Katalog</p>
     <h1>Katalog produktów</h1>
-    <p class="crumbs"><a href="index.html">Strona główna</a> / Produkty</p>
+    <p class="lead">Wybierz dział po lewej. Ceny i dostępność potwierdzimy telefonicznie.</p>
   </div>
 </section>
 
-<section class="products-layout">
+<section class="catalogue">
   <div class="container">
-    <aside class="filters">
-      <h4>Kategorie</h4>
+    <aside class="filters" aria-label="Filtr działów">
+      <p class="filters-title">Działy</p>
       <ul id="category-filters">
-        <li><a href="#" data-filter="all" class="active">Wszystkie produkty</a></li>
+        <li><a href="produkty.html" data-filter="all" class="active">Wszystkie produkty</a></li>
       </ul>
-      <a href="kontakt.html" class="btn btn-primary btn-sm">Zapytaj o cenę</a>
+      <a href="kontakt.html" class="btn btn-outline">Zapytaj o cenę</a>
     </aside>
-
     <div>
-      <div class="product-grid" id="product-grid"></div>
+      <div class="product-grid" id="product-grid"><p class="loading-msg">Katalog wczytuje się z pliku produktów. Jeśli nic się nie pojawi, zadzwoń: <a href="tel:+48501646866">501 646 866</a>.</p></div>
     </div>
   </div>
 </section>
-
-<section class="newsletter">
-  <div class="container">
-    <div>
-      <h2>Nie widzisz produktu, którego szukasz?</h2>
-      <p>Katalog na stronie to tylko część asortymentu — zapytaj o resztę.</p>
-    </div>
-    <a href="kontakt.html" class="btn btn-accent">Napisz do nas</a>
-  </div>
-</section>
+</main>
 
 <footer class="site-footer">
-  <div class="brand-stripe"></div>
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-about">
-        <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="MAXI Hurtownia Kwidzyn" width="680" height="300"></a>
+      <div class="footer-mast">
+        <a href="index.html" class="logo" aria-label="MAXI Hurtownia Kwidzyn, strona główna"><img src="assets/img/logo.png" alt="MAXI Hurtownia Kwidzyn" width="680" height="300"></a>
         <p>Hurtownia artykułów spożywczych w Kwidzynie: przyprawy, bakalie, artykuły cukiernicze i wędliniarskie, opakowania oraz środki czystości.</p>
       </div>
       <div>
-        <h4>Asortyment</h4>
+        <h2 class="footer-title">Działy</h2>
         <ul>
           <li><a href="produkty.html?cat=przyprawy-bakalie">Przyprawy i bakalie</a></li>
-          <li><a href="produkty.html?cat=jednorazowe">Jednorazowe</a></li>
-          <li><a href="produkty.html?cat=gospodarcze">Gospodarcze</a></li>
+          <li><a href="produkty.html?cat=jednorazowe">Artykuły jednorazowe</a></li>
+          <li><a href="produkty.html?cat=gospodarcze">Artykuły gospodarcze</a></li>
           <li><a href="produkty.html?cat=cukiernictwo">Cukiernictwo</a></li>
-          <li><a href="produkty.html?cat=wedliniarskie">Wędliniarskie</a></li>
-          <li><a href="produkty.html?cat=dekoracje">Dekoracje</a></li>
+          <li><a href="produkty.html?cat=wedliniarskie">Artykuły wędliniarskie</a></li>
+          <li><a href="produkty.html?cat=dekoracje">Dekoracje okolicznościowe</a></li>
           <li><a href="produkty.html?cat=sezonowe">Sezonowe</a></li>
         </ul>
       </div>
       <div>
-        <h4>Hurtownia</h4>
+        <h2 class="footer-title">Hurtownia</h2>
         <ul>
           <li><a href="index.html">Strona główna</a></li>
           <li><a href="produkty.html">Katalog produktów</a></li>
@@ -114,21 +85,19 @@
         </ul>
       </div>
       <div>
-        <h4>Kontakt</h4>
+        <h2 class="footer-title">Kontakt</h2>
         <ul>
           <li>ul. 11 Listopada 27, 82-500 Kwidzyn</li>
           <li><a href="tel:+48501646866">501 646 866</a></li>
           <li><a href="tel:+48789815215">789 815 215</a></li>
           <li><a href="mailto:maxi.kwidzyn@onet.pl">maxi.kwidzyn@onet.pl</a></li>
-          <li>Pon–Pt 9:00–16:00, Sob 9:00–12:00</li>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 MAXI Hurtownia Kwidzyn. Wszelkie prawa zastrzeżone.</div>
+    <p class="footer-bottom">© 2026 MAXI Hurtownia Kwidzyn</p>
   </div>
 </footer>
-
-<script src="assets/js/products.js?v=8"></script>
-<script src="assets/js/main.js?v=8"></script>
+<script src="assets/js/products.js?v=9"></script>
+<script src="assets/js/main.js?v=9"></script>
 </body>
 </html>

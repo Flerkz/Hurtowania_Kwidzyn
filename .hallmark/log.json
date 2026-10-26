@@ -1,0 +1,34 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Catalogue Front",
+  "theme": "brand",
+  "axes": "light/grotesk-sans/chromatic-red",
+  "hero": "Stage with department rail",
+  "nav": "edge-aligned bar with search and phone",
+  "footer": "mast",
+  "imagery": "own shop photos",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "rail-stage/grid-tiles/bento-photos/rows-reviews/band-visit/mast",
+  "sections": [
+   "hero",
+   "departments grid",
+   "shelves bento",
+   "reviews rows",
+   "visit band",
+   "footer"
+  ],
+  "signature": "the logo seven bars as the department colour key",
+  "waived": [
+   "42",
+   "44c",
+   "78",
+   "79"
+  ],
+  "prompt": "a food wholesaler in Kwidzyn: spices, baking supplies, butchery supplies, party decorations; visit and call",
+  "date": "2026-10-26"
+ }
+]

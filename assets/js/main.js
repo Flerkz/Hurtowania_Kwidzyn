@@ -28,7 +28,10 @@ function initMobileMenu() {
   const toggle = document.querySelector('.mobile-toggle');
   const catNav = document.querySelector('.category-nav');
   if (!toggle || !catNav) return;
-  toggle.addEventListener('click', () => catNav.classList.toggle('is-open'));
+  toggle.addEventListener('click', () => {
+    const open = catNav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
 }
 
 function markActiveNavLink() {
@@ -54,33 +57,37 @@ function categoryLabel(p) {
   return sub ? `${cat.name} › ${sub.name}` : cat.name;
 }
 
-// Pionowe menu kategorii po lewej; podkategorie wysuwają się po najechaniu.
+// Pionowe menu działów po lewej; podkategorie wysuwają się po najechaniu.
+// Strona ma tę listę także w HTML (bez JS), skrypt odświeża ją z products.js.
 function initSideCategories() {
   const list = document.getElementById('side-categories');
   if (!list || typeof CATEGORIES === 'undefined') return;
   list.innerHTML = CATEGORIES.map((c) => `
     <li style="--c:${c.color}">
-      <a class="side-cat" href="produkty.html?cat=${c.slug}">${escapeHtml(c.name)}</a>
+      <a class="side-cat" href="produkty.html?cat=${c.slug}"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">${escapeHtml(c.name)}</span></a>
       <div class="side-flyout">
-        <a class="side-flyout-title" href="produkty.html?cat=${c.slug}">${escapeHtml(c.name)} →</a>
+        <a class="side-flyout-title" href="produkty.html?cat=${c.slug}">${escapeHtml(c.name)}</a>
         <ul>${c.subs.map((s) => `<li><a href="produkty.html?cat=${c.slug}&sub=${s.slug}">${escapeHtml(s.name)}</a></li>`).join('')}</ul>
       </div>
     </li>
-  `).join('') + '<li class="side-all"><a class="side-cat" href="produkty.html">Wszystkie produkty</a></li>';
+  `).join('') + '<li class="side-all"><a class="side-cat" href="produkty.html"><span class="side-cat-name">Wszystkie produkty</span></a></li>';
 }
 
-// Kafelki kategorii na stronie głównej (dane z CATEGORIES w products.js).
+// Kafelki działów na stronie głównej (dane z CATEGORIES w products.js).
 function initCategoryTiles() {
   const box = document.getElementById('category-tiles');
   if (!box || typeof CATEGORIES === 'undefined') return;
   const shown = 6;
-  box.innerHTML = CATEGORIES.map((c) => `
+  box.innerHTML = CATEGORIES.map((c) => {
+    const rest = c.subs.length - shown;
+    return `
     <a class="cat-tile" href="produkty.html?cat=${c.slug}" style="--c:${c.color}">
+      <span class="marker" aria-hidden="true"></span>
       <h3>${escapeHtml(c.name)}</h3>
       <ul>${c.subs.slice(0, shown).map((s) => `<li>${escapeHtml(s.name)}</li>`).join('')}</ul>
-      <span class="more">${c.subs.length > shown ? `+${c.subs.length - shown} więcej · ` : ''}Zobacz →</span>
-    </a>
-  `).join('');
+      <span class="more">${rest > 0 ? `i ${rest} kolejne, ` : ''}<span class="go">zobacz dział</span></span>
+    </a>`;
+  }).join('');
 }
 
 function initProductsPage() {
@@ -98,7 +105,7 @@ function initProductsPage() {
   function renderGrid(products) {
     if (!products.length) {
       grid.innerHTML = activeCategory !== 'all' && !query
-        ? '<p class="loading-msg">Tego asortymentu nie ma jeszcze w katalogu online — znajdziesz go w hurtowni. <a href="kontakt.html">Zapytaj o dostępność</a>.</p>'
+        ? '<p class="loading-msg">Tego asortymentu nie ma jeszcze w katalogu online, ale znajdziesz go w hurtowni. <a href="kontakt.html">Zapytaj o dostępność</a>.</p>'
         : '<p class="loading-msg">Brak produktów spełniających kryteria.</p>';
       return;
     }
@@ -107,7 +114,7 @@ function initProductsPage() {
         <div class="thumb"><img src="${p.image}" alt="${escapeHtml(p.name)}"></div>
         <div class="info">
           <span class="cat-label">${escapeHtml(categoryLabel(p))}</span>
-          <h3>${escapeHtml(p.name)}</h3>
+          <h2>${escapeHtml(p.name)}</h2>
           <div class="price-row">
             <span class="price">${p.price == null ? 'Zapytaj o cenę' : `${p.price.toFixed(2).replace('.', ',')} zł`}</span>
           </div>
@@ -205,11 +212,11 @@ function initGoogleBadge() {
   badge.className = 'g-badge';
   badge.innerHTML = `
     <a href="${GOOGLE_REVIEWS.url}" target="_blank" rel="noopener" aria-label="Ocena ${GOOGLE_REVIEWS.rating} na 5 w Google, ${GOOGLE_REVIEWS.count} opinii">
-      <span class="g-badge-label">Opinie Google</span>
-      <span class="g-badge-score"><strong>${GOOGLE_REVIEWS.rating}</strong><span class="g-badge-stars">★★★★★</span></span>
-      <span class="g-badge-count">${GOOGLE_REVIEWS.count} opinii</span>
+      <span class="g-badge-score">${GOOGLE_REVIEWS.rating}</span>
+      <span class="g-badge-stars" aria-hidden="true">★★★★★</span>
+      <span class="g-badge-count">${GOOGLE_REVIEWS.count} opinii w Google</span>
     </a>
-    <button type="button" class="g-badge-close" aria-label="Ukryj">×</button>`;
+    <button type="button" class="g-badge-close" aria-label="Ukryj ocenę Google">×</button>`;
   badge.querySelector('.g-badge-close').addEventListener('click', () => {
     badge.remove();
     try { sessionStorage.setItem('gBadgeHidden', '1'); } catch (e) { /* ignoruj */ }

@@ -1,4 +1,4 @@
-// Katalog MAXI Hurtownia Kwidzyn — dane statyczne, bez serwera i bazy danych.
+// Katalog MAXI Hurtownia Kwidzyn, dane statyczne, bez serwera i bazy danych.
 //
 // CATEGORIES to kafelki kategorii (strona główna + panel po lewej w katalogu).
 // Aby dodać podkategorię, dopisz ją do listy `subs` danej kategorii.
@@ -101,12 +101,12 @@ const PRODUCTS = [
   { id: 11, category: 'gospodarcze', sub: 'reczniki', name: 'Ręczniki papierowe ZZ, karton (20 szt.)', price: 72.00, image: 'https://images.unsplash.com/photo-1550963295-019d8a8a61c5?auto=format&fit=crop&w=500&q=80' },
   { id: 12, category: 'cukiernictwo', sub: 'kartony', name: 'Pudełka na tort 26×26 cm (25 szt.)', price: 55.00, image: 'https://images.unsplash.com/photo-1652862729869-2f4e80c1849d?auto=format&fit=crop&w=500&q=80' },
   // Produkty ze zdjęć hurtowni.
-  { id: 13, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours Natural Drip Raspberry — polewa do tortów', price: null, image: 'assets/img/sklep/maxi-1.jpg' },
+  { id: 13, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours Natural Drip Raspberry, polewa do tortów', price: null, image: 'assets/img/sklep/maxi-1.jpg' },
   { id: 14, category: 'cukiernictwo', sub: 'galaretki', name: 'Food Colours Pectin NH 40 g', price: null, image: 'assets/img/sklep/maxi-2.jpg' },
-  { id: 15, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours barwniki w żelu — Royal Blue, Rose Pink', price: null, image: 'assets/img/sklep/maxi-3.jpg' },
-  { id: 16, category: 'cukiernictwo', sub: 'ozdoby', name: 'Food Colours New Silver Glitter — brokat w proszku', price: null, image: 'assets/img/sklep/maxi-4.jpg' },
+  { id: 15, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours barwniki w żelu, Royal Blue, Rose Pink', price: null, image: 'assets/img/sklep/maxi-3.jpg' },
+  { id: 16, category: 'cukiernictwo', sub: 'ozdoby', name: 'Food Colours New Silver Glitter, brokat w proszku', price: null, image: 'assets/img/sklep/maxi-4.jpg' },
   { id: 17, category: 'cukiernictwo', sub: 'ozdoby', name: 'Food Colours Piping Gel', price: null, image: 'assets/img/sklep/maxi-5.jpg' },
-  { id: 18, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours Liquid Colour — barwnik w płynie, fioletowy', price: null, image: 'assets/img/sklep/maxi-6.jpg' },
+  { id: 18, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours Liquid Colour, barwnik w płynie, fioletowy', price: null, image: 'assets/img/sklep/maxi-6.jpg' },
   { id: 19, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours Lustre', price: null, image: 'assets/img/sklep/maxi-7.jpg' },
-  { id: 20, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours barwnik spożywczy — niebieski', price: null, image: 'assets/img/sklep/maxi-8.jpg' },
+  { id: 20, category: 'cukiernictwo', sub: 'barwniki', name: 'Food Colours barwnik spożywczy, niebieski', price: null, image: 'assets/img/sklep/maxi-8.jpg' },
 ];

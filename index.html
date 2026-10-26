@@ -3,149 +3,181 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAXI Hurtownia Kwidzyn — hurtownia spożywcza w Kwidzynie</title>
-<meta name="description" content="MAXI Hurtownia Kwidzyn: przyprawy, bakalie, artykuły cukiernicze i wędliniarskie, woreczki HDPE, pojemniki i środki czystości.">
+<title>MAXI Hurtownia Kwidzyn | przyprawy, cukiernictwo, dekoracje</title>
+<meta name="description" content="Hurtownia MAXI przy ul. 11 Listopada 27 w Kwidzynie: przyprawy, bakalie, artykuły cukiernicze i wędliniarskie, opakowania, dekoracje.">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="assets/css/style.css?v=9">
 </head>
 <body>
 
-<div class="topbar">
-  <div class="container">
-    <div class="topbar-left">
-      <a href="tel:+48501646866">501 646 866</a>
-      <a href="mailto:maxi.kwidzyn@onet.pl">maxi.kwidzyn@onet.pl</a>
-    </div>
-    <div class="topbar-right">
-      <span>ul. 11 Listopada 27, 82-500 Kwidzyn · Pon–Pt 9:00–16:00, Sob 9:00–12:00</span>
-    </div>
-  </div>
-</div>
-
 <header class="site-header">
-  <div class="brand-stripe"></div>
-  <div class="header-main container">
-    <a href="index.html" class="logo" aria-label="MAXI Hurtownia Kwidzyn — strona główna">
+  <div class="brand-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="container header-bar">
+    <a href="index.html" class="logo" aria-label="MAXI Hurtownia Kwidzyn, strona główna">
       <img src="assets/img/logo.png" alt="MAXI Hurtownia Kwidzyn" width="680" height="300">
     </a>
-
-    <form class="search-form" role="search" action="produkty.html" method="get">
-      <input type="search" name="q" placeholder="Czego szukasz? np. barwniki, sól, balony" aria-label="Szukaj produktów">
-      <button type="submit" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-    </form>
-
-    <div class="header-actions">
-      <a class="header-phone" href="tel:+48501646866">Zadzwoń do nas<strong>501 646 866</strong></a>
-      <a class="btn btn-primary btn-sm" href="kontakt.html">Zapytaj o ofertę</a>
-      <button class="mobile-toggle" aria-label="Menu">☰</button>
-    </div>
-  </div>
-
-  <nav class="category-nav main-nav">
-    <div class="container">
+    <nav class="category-nav main-nav" aria-label="Główna nawigacja">
       <a href="index.html">Strona główna</a>
       <a href="produkty.html">Katalog produktów</a>
       <a href="o-nas.html">O nas</a>
       <a href="kontakt.html">Kontakt</a>
-    </div>
-  </nav>
+    </nav>
+    <form class="search-form" role="search" action="produkty.html" method="get">
+      <input type="search" name="q" placeholder="Szukaj, np. barwniki, sól, balony" aria-label="Szukaj produktów">
+      <button type="submit" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    </form>
+    <a class="header-phone" href="tel:+48501646866"><small>Zadzwoń</small><strong>501 646 866</strong></a>
+    <button class="mobile-toggle" type="button" aria-label="Pokaż menu" aria-expanded="false">Menu</button>
+  </div>
 </header>
+<main>
 
 <section class="hero">
-  <div class="container">
-    <aside class="side-cats" aria-label="Kategorie produktów">
-      <h4>Kategorie</h4>
-      <ul id="side-categories"></ul>
-    </aside>
+  <div class="container hero-grid">
+    <nav class="side-cats" aria-label="Działy hurtowni">
+      <p class="side-title">Działy hurtowni</p>
+      <ul id="side-categories">
+        <li style="--c:var(--yellow)">
+          <a class="side-cat" href="produkty.html?cat=przyprawy-bakalie"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Przyprawy i bakalie</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=przyprawy-bakalie">Przyprawy i bakalie</a>
+            <ul><li><a href="produkty.html?cat=przyprawy-bakalie&amp;sub=przyprawy-mono">Przyprawy jednoskładnikowe</a></li><li><a href="produkty.html?cat=przyprawy-bakalie&amp;sub=mieszanki">Mieszanki przypraw</a></li><li><a href="produkty.html?cat=przyprawy-bakalie&amp;sub=sol">Sól</a></li><li><a href="produkty.html?cat=przyprawy-bakalie&amp;sub=orzechy">Orzechy</a></li><li><a href="produkty.html?cat=przyprawy-bakalie&amp;sub=owoce">Owoce suszone</a></li></ul>
+          </div>
+        </li>
+        <li style="--c:var(--orange)">
+          <a class="side-cat" href="produkty.html?cat=jednorazowe"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Artykuły jednorazowe</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=jednorazowe">Artykuły jednorazowe</a>
+            <ul><li><a href="produkty.html?cat=jednorazowe&amp;sub=kubki">Kubki</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=opakowania">Opakowania</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=naczynia">Naczynia</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=pojemniki">Pojemniki</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=serwetki">Serwetki</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=obrusy">Obrusy</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=slomki">Słomki</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=tasmy">Taśmy</a></li><li><a href="produkty.html?cat=jednorazowe&amp;sub=wiadra">Wiadra</a></li></ul>
+          </div>
+        </li>
+        <li style="--c:var(--cyan)">
+          <a class="side-cat" href="produkty.html?cat=gospodarcze"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Artykuły gospodarcze</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=gospodarcze">Artykuły gospodarcze</a>
+            <ul><li><a href="produkty.html?cat=gospodarcze&amp;sub=folie">Folie</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=rekawice">Rękawice</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=reczniki">Ręczniki</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=chemia">Chemia</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=worki-na-smieci">Worki na śmieci</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=worki">Worki</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=famex">Famex</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=sloiki">Słoiki</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=beczki">Beczki</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=oleje">Oleje</a></li><li><a href="produkty.html?cat=gospodarcze&amp;sub=swiece">Świece i podgrzewacze</a></li></ul>
+          </div>
+        </li>
+        <li style="--c:var(--red)">
+          <a class="side-cat" href="produkty.html?cat=cukiernictwo"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Cukiernictwo</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=cukiernictwo">Cukiernictwo</a>
+            <ul><li><a href="produkty.html?cat=cukiernictwo&amp;sub=barwniki">Barwniki</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=posypki">Posypki</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=ozdoby">Ozdoby cukrowe</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=narzedzia">Narzędzia</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=kartony">Kartony do ciast</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=podklady">Podkłady</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=oplatki">Opłatki</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=toppery">Toppery</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=galaretki">Galaretki</a></li><li><a href="produkty.html?cat=cukiernictwo&amp;sub=smietany">Śmietany</a></li></ul>
+          </div>
+        </li>
+        <li style="--c:var(--charcoal)">
+          <a class="side-cat" href="produkty.html?cat=wedliniarskie"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Artykuły wędliniarskie</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=wedliniarskie">Artykuły wędliniarskie</a>
+            <ul><li><a href="produkty.html?cat=wedliniarskie&amp;sub=siatki">Siatki</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=jelita">Flaki i jelita</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=czesci-maszynek">Części do maszynek</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=przedza">Przędza</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=noze">Noże</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=haki">Haki</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=termometry">Termometry</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=sol">Sól</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=worki">Worki</a></li><li><a href="produkty.html?cat=wedliniarskie&amp;sub=mieszanki">Mieszanki przypraw</a></li></ul>
+          </div>
+        </li>
+        <li style="--c:var(--purple)">
+          <a class="side-cat" href="produkty.html?cat=dekoracje"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Dekoracje okolicznościowe</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=dekoracje">Dekoracje okolicznościowe</a>
+            <ul><li><a href="produkty.html?cat=dekoracje&amp;sub=balony">Balony</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=swieczki">Świeczki i cyferki</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=wstazki">Wstążki i serpentyny</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=kurtyny">Kurtyny</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=banery">Banery</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=zimne-ognie">Zimne ognie</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=piniaty">Piniaty</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=konfetti">Konfetti</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=papier">Papier prezentowy</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=stojaki">Stojaki</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=kokardy">Kokardy</a></li><li><a href="produkty.html?cat=dekoracje&amp;sub=wypelnienia">Wypełnienia do prezentów</a></li></ul>
+          </div>
+        </li>
+        <li style="--c:var(--blue)">
+          <a class="side-cat" href="produkty.html?cat=sezonowe"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Sezonowe</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=sezonowe">Sezonowe</a>
+            <ul><li><a href="produkty.html?cat=sezonowe&amp;sub=halloween">Halloween</a></li><li><a href="produkty.html?cat=sezonowe&amp;sub=walentynki">Walentynki</a></li><li><a href="produkty.html?cat=sezonowe&amp;sub=wielkanoc">Wielkanoc</a></li><li><a href="produkty.html?cat=sezonowe&amp;sub=boze-narodzenie">Boże Narodzenie i bombki</a></li></ul>
+          </div>
+        </li>
+        <li style="--c:var(--gray)">
+          <a class="side-cat" href="produkty.html?cat=inne"><span class="marker" aria-hidden="true"></span><span class="side-cat-name">Inne</span></a>
+          <div class="side-flyout">
+            <a class="side-flyout-title" href="produkty.html?cat=inne">Inne</a>
+            <ul><li><a href="produkty.html?cat=inne&amp;sub=kartki">Kartki okolicznościowe</a></li><li><a href="produkty.html?cat=inne&amp;sub=torby">Torby prezentowe</a></li></ul>
+          </div>
+        </li>
+        <li class="side-all"><a class="side-cat" href="produkty.html"><span class="side-cat-name">Wszystkie produkty</span></a></li>
+      </ul>
+    </nav>
     <div class="hero-copy">
-      <span class="eyebrow">Hurtownia w Kwidzynie</span>
-      <h1>Hurtownia spożywcza <em>w Kwidzynie</em></h1>
-      <p class="lead">Przyprawy, bakalie, artykuły cukiernicze i wędliniarskie, woreczki HDPE, pojemniki oraz środki czystości — wszystko w jednym miejscu.</p>
-      <div class="hero-cta">
-        <a href="produkty.html" class="btn btn-primary">Zobacz katalog →</a>
-        <a href="kontakt.html" class="btn btn-outline">Zapytaj o ofertę</a>
+      <h1>Hurtownia MAXI w&nbsp;Kwidzynie</h1>
+      <p class="lead">Przyprawy, cukiernictwo, artykuły wędliniarskie i dekoracje na każdą okazję.</p>
+      <div class="hero-actions">
+        <a href="produkty.html" class="btn btn-primary">Przeglądaj katalog</a>
+        <a href="kontakt.html#dojazd" class="text-link">Jak dojechać</a>
       </div>
+      <dl class="hero-facts">
+        <div><dt>Adres</dt><dd>11 Listopada 27</dd></div>
+        <div><dt>Otwarte</dt><dd>pon.-pt. 9:00-16:00<br>sob. 9:00-12:00</dd></div>
+      </dl>
     </div>
-    <div class="hero-media">
-      <img src="assets/img/sklep/maxi-1.jpg" alt="Artykuły cukiernicze na półkach hurtowni MAXI w Kwidzynie">
+    <figure class="hero-media">
+      <img src="assets/img/sklep/maxi-1.jpg" alt="Polewa Natural Drip na tle półek z barwnikami w hurtowni MAXI" width="1000" height="1000" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="section categories" aria-labelledby="cats-title">
+  <div class="container">
+    <div class="head-split">
+      <h2 id="cats-title">Osiem działów pod jednym adresem</h2>
+      <p class="lead">Wybierz dział, aby zobaczyć produkty i podkategorie.</p>
+    </div>
+    <div class="cat-grid" id="category-tiles">
+      <a class="cat-tile" href="produkty.html?cat=przyprawy-bakalie" style="--c:var(--yellow)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Przyprawy i bakalie</h3>
+        <ul><li>Przyprawy jednoskładnikowe</li><li>Mieszanki przypraw</li><li>Sól</li><li>Orzechy</li><li>Owoce suszone</li></ul>
+        <span class="more"><span class="go">zobacz dział</span></span>
+      </a>
+      <a class="cat-tile" href="produkty.html?cat=jednorazowe" style="--c:var(--orange)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Artykuły jednorazowe</h3>
+        <ul><li>Kubki</li><li>Opakowania</li><li>Naczynia</li><li>Pojemniki</li><li>Serwetki</li><li>Obrusy</li></ul>
+        <span class="more">i 3 kolejne, <span class="go">zobacz dział</span></span>
+      </a>
+      <a class="cat-tile" href="produkty.html?cat=gospodarcze" style="--c:var(--cyan)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Artykuły gospodarcze</h3>
+        <ul><li>Folie</li><li>Rękawice</li><li>Ręczniki</li><li>Chemia</li><li>Worki na śmieci</li><li>Worki</li></ul>
+        <span class="more">i 5 kolejne, <span class="go">zobacz dział</span></span>
+      </a>
+      <a class="cat-tile" href="produkty.html?cat=cukiernictwo" style="--c:var(--red)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Cukiernictwo</h3>
+        <ul><li>Barwniki</li><li>Posypki</li><li>Ozdoby cukrowe</li><li>Narzędzia</li><li>Kartony do ciast</li><li>Podkłady</li></ul>
+        <span class="more">i 4 kolejne, <span class="go">zobacz dział</span></span>
+      </a>
+      <a class="cat-tile" href="produkty.html?cat=wedliniarskie" style="--c:var(--charcoal)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Artykuły wędliniarskie</h3>
+        <ul><li>Siatki</li><li>Flaki i jelita</li><li>Części do maszynek</li><li>Przędza</li><li>Noże</li><li>Haki</li></ul>
+        <span class="more">i 4 kolejne, <span class="go">zobacz dział</span></span>
+      </a>
+      <a class="cat-tile" href="produkty.html?cat=dekoracje" style="--c:var(--purple)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Dekoracje okolicznościowe</h3>
+        <ul><li>Balony</li><li>Świeczki i cyferki</li><li>Wstążki i serpentyny</li><li>Kurtyny</li><li>Banery</li><li>Zimne ognie</li></ul>
+        <span class="more">i 6 kolejne, <span class="go">zobacz dział</span></span>
+      </a>
+      <a class="cat-tile" href="produkty.html?cat=sezonowe" style="--c:var(--blue)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Sezonowe</h3>
+        <ul><li>Halloween</li><li>Walentynki</li><li>Wielkanoc</li><li>Boże Narodzenie i bombki</li></ul>
+        <span class="more"><span class="go">zobacz dział</span></span>
+      </a>
+      <a class="cat-tile" href="produkty.html?cat=inne" style="--c:var(--gray)">
+        <span class="marker" aria-hidden="true"></span>
+        <h3>Inne</h3>
+        <ul><li>Kartki okolicznościowe</li><li>Torby prezentowe</li></ul>
+        <span class="more"><span class="go">zobacz dział</span></span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="trust-strip">
+<section class="shelves band" aria-labelledby="shelves-title">
   <div class="container">
-    <div class="trust-item"><span class="ic" style="--c:var(--yellow)"></span><span>Ceny hurtowe</span></div>
-    <div class="trust-item"><span class="ic" style="--c:var(--orange)"></span><span>Szeroki asortyment w jednym miejscu</span></div>
-    <div class="trust-item"><span class="ic" style="--c:var(--cyan)"></span><span>Odbiór w hurtowni w Kwidzynie</span></div>
-    <div class="trust-item"><span class="ic" style="--c:#fff"></span><span>Oferta dla gastronomii, sklepów i firm</span></div>
-  </div>
-</section>
-
-<section class="categories">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Kategorie</span>
-      <h2>Nasz asortyment w jednym miejscu</h2>
-      <p>Przyprawy, cukiernictwo, artykuły wędliniarskie, dekoracje i więcej — wybierz kategorię.</p>
-    </div>
-    <div class="cat-grid" id="category-tiles"></div>
-    </div>
-  </div>
-</section>
-
-<section class="value-props">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Dlaczego MAXI</span>
-      <h2>Hurtownia, która oszczędza Twój czas</h2>
-      <p>Zaopatrz lokal, sklep lub firmę podczas jednej wizyty.</p>
-    </div>
-    <div class="value-grid">
-      <div class="value-card" style="--c:var(--yellow)">
-        <h3>Ceny hurtowe</h3>
-        <p>Kupujesz w opakowaniach zbiorczych, w cenach dopasowanych do potrzeb biznesu.</p>
-      </div>
-      <div class="value-card" style="--c:var(--red)">
-        <h3>Wszystko w jednym miejscu</h3>
-        <p>Opakowania, naczynia, artykuły cukiernicze i chemia — bez jeżdżenia po kilku dostawcach.</p>
-      </div>
-      <div class="value-card" style="--c:var(--blue)">
-        <h3>Lokalnie, w Kwidzynie</h3>
-        <p>Jesteśmy na miejscu — doradzimy przy doborze opakowań i przygotujemy zamówienie do odbioru.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="steps">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Jak zamówić</span>
-      <h2>Trzy proste kroki</h2>
-    </div>
-    <div class="steps-grid">
-      <div class="step" style="--c:var(--yellow)">
-        <h3>Przejrzyj katalog</h3>
-        <p>Sprawdź asortyment na stronie i zanotuj produkty, które Cię interesują.</p>
-      </div>
-      <div class="step" style="--c:var(--red)">
-        <h3>Zadzwoń lub napisz</h3>
-        <p>Potwierdzimy dostępność, ceny i przygotujemy ofertę dla Twojej firmy.</p>
-      </div>
-      <div class="step" style="--c:var(--blue)">
-        <h3>Odbierz zamówienie</h3>
-        <p>Towar czeka na Ciebie w hurtowni w Kwidzynie.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="gallery">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Z naszych półek</span>
-      <h2>Zajrzyj do hurtowni</h2>
-      <p>Zdjęcia z naszego sklepu w Kwidzynie.</p>
+    <div class="head-split">
+      <h2 id="shelves-title">Prosto z naszych półek</h2>
+      <p class="lead">Zdjęcia ze sklepu przy 11 Listopada. Kliknij, aby powiększyć.</p>
     </div>
     <div class="gallery-grid">
       <img src="assets/img/sklep/maxi-2.jpg" alt="Pektyna NH na tle półek z barwnikami" loading="lazy" width="1000" height="1000">
@@ -158,92 +190,73 @@
   </div>
 </section>
 
-<section class="reviews">
-  <div class="container">
-    <div class="reviews-head">
-      <div>
-        <span class="eyebrow">Opinie klientów</span>
-        <h2>Co mówią o nas klienci</h2>
-      </div>
-      <a class="rating-badge" href="https://maps.google.com/?cid=16770552195896311260" target="_blank" rel="noopener">
-        <strong>4,7</strong>
-        <span class="review-stars" aria-hidden="true">★★★★★</span>
-        <small>61 opinii w Google</small>
-      </a>
+<section class="section reviews" aria-labelledby="reviews-title">
+  <div class="container reviews-layout">
+    <div class="rating">
+      <h2 id="reviews-title">Co piszą klienci w Google</h2>
+      <p class="rating-score">4,7</p>
+      <p><span class="stars" aria-label="4,7 na 5 gwiazdek">★★★★★</span><br>średnia z 61 opinii</p>
+      <a class="text-link" href="https://maps.google.com/?cid=16770552195896311260" target="_blank" rel="noopener">Przeczytaj wszystkie opinie</a>
     </div>
-    <div class="reviews-grid">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 na 5 gwiazdek">★★★★★</div>
-        <blockquote>„Niesamowite miejsce, z dużą ilością asortymentu, np. urodzinowego czy komunijnego. Można też kupić najróżniejsze przyprawy. Polecam”</blockquote>
-        <figcaption>Amelia J. <span>· opinia w Google</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 na 5 gwiazdek">★★★★★</div>
-        <blockquote>„Mega duży asortyment i przemiła obsługa, polecam serdecznie”</blockquote>
-        <figcaption>Kasia <span>· opinia w Google</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 na 5 gwiazdek">★★★★★</div>
-        <blockquote>„Polecam. Nóż do chleba świetny. Kubeczki, talerzyki itp. dobrej jakości”</blockquote>
-        <figcaption>Jan S. <span>· opinia w Google</span></figcaption>
-      </figure>
-    </div>
-    <div class="reviews-cta">
-      <a class="btn btn-outline btn-sm" href="https://maps.google.com/?cid=16770552195896311260" target="_blank" rel="noopener">Zobacz wszystkie opinie</a>
-    </div>
+    <ul class="review-list">
+        <li>
+          <blockquote>„Niesamowite miejsce, z dużą ilością asortymentu, np. urodzinowego czy komunijnego. Można też kupić najróżniejsze przyprawy. Polecam”</blockquote>
+          <p class="who"><strong>Amelia J.</strong>opinia w Google</p>
+        </li>
+        <li>
+          <blockquote>„Mega duży asortyment i przemiła obsługa, polecam serdecznie”</blockquote>
+          <p class="who"><strong>Kasia</strong>opinia w Google</p>
+        </li>
+        <li>
+          <blockquote>„Polecam. Nóż do chleba świetny. Kubeczki, talerzyki itp. dobrej jakości”</blockquote>
+          <p class="who"><strong>Jan S.</strong>opinia w Google</p>
+        </li>
+    </ul>
   </div>
 </section>
 
-<section class="about-block alt">
-  <div class="container">
+<section class="visit band" aria-labelledby="visit-title">
+  <div class="container visit-grid">
     <div>
-      <span class="eyebrow">O hurtowni</span>
-      <h2>MAXI Hurtownia Kwidzyn</h2>
-      <p>Hurtownia artykułów spożywczych: przypraw, bakalii, artykułów do wyrobów wędliniarskich i cukierniczych, woreczków HDPE, pojemników i środków czystości.</p>
-      <ul>
-        <li>Przyprawy i bakalie</li>
-        <li>Artykuły cukiernicze — barwniki, żele, dekoracje</li>
-        <li>Artykuły do wyrobów wędliniarskich</li>
-        <li>Woreczki HDPE i pojemniki</li>
-        <li>Środki czystości</li>
-      </ul>
+      <h2 id="visit-title">Zajrzyj na 11 Listopada 27</h2>
+      <a class="text-link" href="kontakt.html#dojazd">Zobacz mapę dojazdu</a>
     </div>
-    <img src="assets/img/sklep/maxi-4.jpg" alt="Półki z artykułami cukierniczymi w hurtowni MAXI">
+    <dl class="visit-facts">
+      <div><dt>Adres</dt><dd>ul. 11 Listopada 27, 82-500 Kwidzyn</dd></div>
+      <div><dt>Godziny otwarcia</dt><dd>pon.-pt. 9:00-16:00<br>sob. 9:00-12:00, niedz. nieczynne</dd></div>
+      <div><dt>Telefon</dt><dd><a href="tel:+48501646866">501 646 866</a><br><a href="tel:+48789815215">789 815 215</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:maxi.kwidzyn@onet.pl">maxi.kwidzyn@onet.pl</a></dd></div>
+    </dl>
+    <ol class="order-steps" aria-label="Jak zamówić">
+      <li><span><strong>Przejrzyj katalog</strong>Zanotuj produkty, które Cię interesują.</span></li>
+      <li><span><strong>Zadzwoń lub napisz</strong>Potwierdzimy dostępność i ceny.</span></li>
+      <li><span><strong>Odbierz w hurtowni</strong>Towar czeka na Ciebie w Kwidzynie.</span></li>
+    </ol>
   </div>
 </section>
-
-<section class="newsletter">
-  <div class="container">
-    <div>
-      <h2>Szukasz konkretnego produktu?</h2>
-      <p>Napisz lub zadzwoń — sprawdzimy dostępność i przygotujemy ofertę.</p>
-    </div>
-    <a href="kontakt.html" class="btn btn-accent">Napisz do nas</a>
-  </div>
-</section>
+</main>
 
 <footer class="site-footer">
-  <div class="brand-stripe"></div>
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-about">
-        <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="MAXI Hurtownia Kwidzyn" width="680" height="300"></a>
+      <div class="footer-mast">
+        <a href="index.html" class="logo" aria-label="MAXI Hurtownia Kwidzyn, strona główna"><img src="assets/img/logo.png" alt="MAXI Hurtownia Kwidzyn" width="680" height="300"></a>
         <p>Hurtownia artykułów spożywczych w Kwidzynie: przyprawy, bakalie, artykuły cukiernicze i wędliniarskie, opakowania oraz środki czystości.</p>
       </div>
       <div>
-        <h4>Asortyment</h4>
+        <h2 class="footer-title">Działy</h2>
         <ul>
           <li><a href="produkty.html?cat=przyprawy-bakalie">Przyprawy i bakalie</a></li>
-          <li><a href="produkty.html?cat=jednorazowe">Jednorazowe</a></li>
-          <li><a href="produkty.html?cat=gospodarcze">Gospodarcze</a></li>
+          <li><a href="produkty.html?cat=jednorazowe">Artykuły jednorazowe</a></li>
+          <li><a href="produkty.html?cat=gospodarcze">Artykuły gospodarcze</a></li>
           <li><a href="produkty.html?cat=cukiernictwo">Cukiernictwo</a></li>
-          <li><a href="produkty.html?cat=wedliniarskie">Wędliniarskie</a></li>
-          <li><a href="produkty.html?cat=dekoracje">Dekoracje</a></li>
+          <li><a href="produkty.html?cat=wedliniarskie">Artykuły wędliniarskie</a></li>
+          <li><a href="produkty.html?cat=dekoracje">Dekoracje okolicznościowe</a></li>
           <li><a href="produkty.html?cat=sezonowe">Sezonowe</a></li>
         </ul>
       </div>
       <div>
-        <h4>Hurtownia</h4>
+        <h2 class="footer-title">Hurtownia</h2>
         <ul>
           <li><a href="index.html">Strona główna</a></li>
           <li><a href="produkty.html">Katalog produktów</a></li>
@@ -252,21 +265,19 @@
         </ul>
       </div>
       <div>
-        <h4>Kontakt</h4>
+        <h2 class="footer-title">Kontakt</h2>
         <ul>
           <li>ul. 11 Listopada 27, 82-500 Kwidzyn</li>
           <li><a href="tel:+48501646866">501 646 866</a></li>
           <li><a href="tel:+48789815215">789 815 215</a></li>
           <li><a href="mailto:maxi.kwidzyn@onet.pl">maxi.kwidzyn@onet.pl</a></li>
-          <li>Pon–Pt 9:00–16:00, Sob 9:00–12:00</li>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 MAXI Hurtownia Kwidzyn. Wszelkie prawa zastrzeżone.</div>
+    <p class="footer-bottom">© 2026 MAXI Hurtownia Kwidzyn</p>
   </div>
 </footer>
-
-<script src="assets/js/products.js?v=8"></script>
-<script src="assets/js/main.js?v=8"></script>
+<script src="assets/js/products.js?v=9"></script>
+<script src="assets/js/main.js?v=9"></script>
 </body>
 </html>
