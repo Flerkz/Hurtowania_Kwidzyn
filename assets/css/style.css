@@ -197,7 +197,6 @@ a:hover { text-decoration-color: currentColor; }
 .product-card .info { display: grid; gap: var(--space-xs); align-content: start; padding-top: var(--space-md); }
 .product-card .cat-label { font-size: var(--text-sm); color: var(--color-muted); }
 .product-card h2 { font-family: var(--font-body); font-weight: 600; font-size: var(--text-lg); line-height: 1.3; letter-spacing: 0; }
-.product-card .price { font-variant-numeric: tabular-nums; font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); color: var(--color-ink); }
 .loading-msg { grid-column: 1 / -1; max-width: 60ch; padding-block: var(--space-xl); font-size: var(--text-lead); color: var(--color-ink-2); }
 .loading-msg a { color: var(--color-accent); font-weight: 600; }
 

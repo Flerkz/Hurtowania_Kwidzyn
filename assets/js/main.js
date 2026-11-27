@@ -115,9 +115,6 @@ function initProductsPage() {
         <div class="info">
           <span class="cat-label">${escapeHtml(categoryLabel(p))}</span>
           <h2>${escapeHtml(p.name)}</h2>
-          <div class="price-row">
-            <span class="price">${p.price == null ? 'Zapytaj o cenę' : `${p.price.toFixed(2).replace('.', ',')} zł`}</span>
-          </div>
         </div>
       </article>
     `).join('');
